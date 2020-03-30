@@ -4,7 +4,13 @@
 
 [Docker Desktop for Mac - Docker Hub](https://hub.docker.com/editions/community/docker-ce-desktop-mac)
 
-## STEP.2 Copy docker-compose.yml
+## STEP.2 Get source
+
+Clone or download to get the source.
+
+[batako/mine_blockly: Let's enjoy programming with Blockly and Minetest! :)](https://github.com/batako/mine_blockly)
+
+## STEP.3 Copy docker-compose.yml
 
 Rename one of the following to `docker-compose.yml`.
 * docker-compose.develop.yml
@@ -12,13 +18,7 @@ Rename one of the following to `docker-compose.yml`.
 
 > Warning: It is recommended to exclude android from `docker-compose.yml` because the build environment of android app build is very likely to fail.
 
-## STEP.4 Get source
-
-Clone or download to get the source.
-
-[batako/mine_blockly: Let's enjoy programming with Blockly and Minetest! :)](https://github.com/batako/mine_blockly)
-
-## STEP.3 Run mine_blockly on Docker
+## STEP.4 Run mine_blockly on Docker
 
 Execute the following command in the root of the source.
 
@@ -49,7 +49,15 @@ Clone or download to get the source.
 
 [batako/mine_blockly: Let's enjoy programming with Blockly and Minetest! :)](https://github.com/batako/mine_blockly)
 
-## STEP.4 Run mine_blockly on Docker
+## STEP.4 Copy docker-compose.yml
+
+Rename one of the following to `docker-compose.yml`.
+* docker-compose.develop.yml
+* docker-compose.reviewer.yml
+
+> Warning: It is recommended to exclude android from `docker-compose.yml` because the build environment of android app build is very likely to fail.
+
+## STEP.5 Run mine_blockly on Docker
 
 Execute the following command in the root of the source.
 
