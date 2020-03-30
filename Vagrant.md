@@ -1,22 +1,22 @@
-#### STEP.1 Install VirtualBox
+## STEP.1 Install VirtualBox
 
 [Downloads – Oracle VM VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
-#### STEP.2 Install Vagrant
+## STEP.2 Install Vagrant
 
 [Download - Vagrant by HashiCorp](https://www.vagrantup.com/downloads.html)
 
-#### STEP.3 Create a vagrant account
+## STEP.3 Create a vagrant account
 
 [Vagrant Cloud](https://app.vagrantup.com/account/new)
 
-#### STEP.4 Login to vagnrat
+## STEP.4 Login to vagnrat
 
 ```
 $ vagrant login
 ```
 
-#### STEP.5 Download centos/7
+## STEP.5 Download centos/7
 
 It is unnecessary if STEP.6 can be executed normally.
 
@@ -42,20 +42,19 @@ Enter your choice: 3
 ==> box: Successfully added box 'centos/7' (v1905.1) for 'virtualbox'!
 ```
 
-#### STEP.6 Run vagrant
+## STEP.6 Run vagrant
 
 ```
 $ vagrant up
 ```
 
-
-#### STEP.7 SSH connection to centos/7
+## STEP.7 SSH connection to centos/7
 
 ```
 $ vagrant ssh
 ```
 
-#### STEP.8 Setup mine_blockly
+## STEP.8 Setup mine_blockly
 
 ```
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/batako/mine_blockly/develop/scripts/installer.centos7.sh)"
