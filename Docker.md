@@ -10,6 +10,8 @@ Rename one of the following to `docker-compose.yml`.
 * docker-compose.develop.yml
 * docker-compose.reviewer.yml
 
+> Warning: It is recommended to exclude android from `docker-compose.yml` because the build environment of android app build is very likely to fail.
+
 ## STEP.4 Get source
 
 Clone or download to get the source.
