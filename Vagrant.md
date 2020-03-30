@@ -18,7 +18,7 @@ $ vagrant login
 
 ## STEP.5 Download centos/7
 
-It is unnecessary if STEP.6 can be executed normally.
+It is unnecessary if STEP.7 can be executed normally.
 
 Select virtualbox for provider.
 
@@ -42,19 +42,25 @@ Enter your choice: 3
 ==> box: Successfully added box 'centos/7' (v1905.1) for 'virtualbox'!
 ```
 
-## STEP.6 Run vagrant
+## STEP.6 Copy Vagrantfile
+
+Rename one of the following to `Vagrantfile`.
+* Vagrantfile.develop
+* Vagrantfile.reviewer
+
+## STEP.7 Run vagrant
 
 ```
 $ vagrant up
 ```
 
-## STEP.7 SSH connection to centos/7
+## STEP.8 SSH connection to centos/7
 
 ```
 $ vagrant ssh
 ```
 
-## STEP.8 Setup mine_blockly
+## STEP.9 Setup mine_blockly
 
 ```
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/batako/mine_blockly/develop/scripts/installer.centos7.sh)"
