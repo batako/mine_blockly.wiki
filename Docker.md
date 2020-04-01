@@ -1,4 +1,4 @@
-# When Mac
+# Mac
 
 ## STEP.1 Install Docker
 
@@ -26,7 +26,7 @@ Execute the following command in the root of the source.
 $ docker-compose up -d
 ```
 
-# When Windows 10 Pro
+# Windows 10 Pro
 
 ## Warning:
 > "Windows 10 Home" is not able to install Docker.
